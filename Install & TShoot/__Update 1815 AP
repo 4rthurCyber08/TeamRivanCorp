@@ -1,0 +1,13 @@
+AP1815i Update
+
+Hard Reset
+
+1. Hold the reset button more than 20s upon connecting via PoE
+
+2. IF the AP has no Mobility Express expect: 
+   AP12.1234.5678>
+   
+3. Update the image via TFTP using the image : AIR-AP1815-K9-ME-8-10-130-0.tar
+
+!@AP1815
+ap-type mobility-express tftp://10.81.1.10/AIR-AP1815-K9-ME-8-10-130-0.tar
