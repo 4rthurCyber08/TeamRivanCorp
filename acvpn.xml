@@ -9,7 +9,7 @@
   <ServerList>
     <HostEntry>
       <HostName>RivanCorp VPN</HostName>
-      <HostAddress>192.168.1.100</HostAddress>
+      <HostAddress>10.3.3.169</HostAddress>
       <PrimaryProtocol>IPsec
         <StandardAuthenticationOnly>
           true
