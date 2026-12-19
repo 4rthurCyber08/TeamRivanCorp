@@ -1,3 +1,6 @@
+Install GitCLI
+winget install --id GitHub.cli
+
 ### Initialize Git - Required per upload
 git init
 git add .
